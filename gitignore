@@ -1,0 +1,26 @@
+# User config — contains personal details, never commit this
+config.py
+
+# API keys
+api_key.txt
+*.key
+
+# Crawled data — too large for git
+*-search-data/
+data/
+data-*/
+index.json
+index-*.json
+nohup.out
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+venv/
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
